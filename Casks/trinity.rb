@@ -1,6 +1,6 @@
 cask "trinity" do
-  version "0.7.0"
-  sha256 "ee81d028933a7358edf359eb879b38b319584888258ca4b8f06e06db74abf945"
+  version "0.8.0"
+  sha256 "a76c80855dc4fb6510898bc7e7ef673bf9564c845f1dc831f30365e7e9929f00"
 
   url "https://github.com/quwisky/trinity-matrix-client/releases/download/v#{version}/Trinity-#{version}-arm64-mac.zip"
   name "Trinity"
