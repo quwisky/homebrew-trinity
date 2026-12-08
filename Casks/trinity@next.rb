@@ -1,6 +1,6 @@
 cask "trinity@next" do
-  version "0.8.0-next.6"
-  sha256 "82daca3aa44611f1ae797bc17a713c3407bba669b9a2601c6b06241ef461bdb4"
+  version "0.9.0-next.0"
+  sha256 "4cdd849176d33ed9326b7b4bf2d562ceccbee785f0311fd9ba83b91066fdd21e"
 
   url "https://github.com/quwisky/trinity-matrix-client/releases/download/v#{version}/Trinity-#{version}-arm64-mac.zip"
   name "Trinity Next"
