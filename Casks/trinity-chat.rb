@@ -1,9 +1,9 @@
-cask "trinity" do
-  version "0.8.0"
-  sha256 "a76c80855dc4fb6510898bc7e7ef673bf9564c845f1dc831f30365e7e9929f00"
+cask "trinity-chat" do
+  version "0.10.0"
+  sha256 "a1fd72a36a2b050c5306aa1c8beefea38b3be48463290701f23e0cce926b737e"
 
-  url "https://github.com/quwisky/trinity-matrix-client/releases/download/v#{version}/Trinity-#{version}-arm64-mac.zip"
-  name "Trinity"
+  url "https://github.com/quwisky/trinity-matrix-client/releases/download/v#{version}/Trinity-Chat-#{version}-arm64-mac.zip"
+  name "Trinity Chat"
   desc "End-to-end encrypted Matrix client"
   homepage "https://github.com/quwisky/trinity-matrix-client"
 
@@ -15,11 +15,13 @@ cask "trinity" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
-  app "Trinity.app"
+  app "Trinity Chat.app"
 
   zap trash: [
+    "~/Library/Application Support/Trinity Chat",
     "~/Library/Application Support/Trinity",
     "~/Library/Caches/dev.trinityproject.trinity",
+    "~/Library/Logs/Trinity Chat",
     "~/Library/Logs/Trinity",
     "~/Library/Preferences/dev.trinityproject.trinity.plist",
     "~/Library/Saved Application State/dev.trinityproject.trinity.savedState",
